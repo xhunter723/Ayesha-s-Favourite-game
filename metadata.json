@@ -1,0 +1,6 @@
+{
+  "name": "Ayesha Stress Relief",
+  "description": "Offline 3D first-person warehouse TDM shooter featuring Ayesha, autonomous 3D runners Mateen and Nida, 4 tactical weapons, mobile multi-touch controls, and graphics presets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

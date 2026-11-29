@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AyeshaStressRelief" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">#FF0B0E14</item>
+        <item name="android:colorBackground">#FF0B0E14</item>
+        <item name="android:statusBarColor">#FF0B0E14</item>
+        <item name="android:navigationBarColor">#FF0B0E14</item>
+    </style>
+</resources>
